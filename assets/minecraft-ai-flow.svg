@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="156" viewBox="0 0 960 156" role="img" aria-labelledby="title">
+  <title id="title">Minecraft AI: Plan, Act, Observe</title>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#254436"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="958" height="154" rx="15"/>
+    </clipPath>
+  </defs>
+  <rect x=".5" y=".5" width="959" height="155" rx="16" fill="#132820" stroke="#456254"/>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="156" fill="url(#grid)"/>
+    <path d="M0 29h14l10-10h92m844 110h-14l-10 10h-92" fill="none" stroke="#456254" stroke-width="2"/>
+  </g>
+  <g fill="#1b382a" stroke="#53765f">
+    <rect x="35" y="37" width="258" height="82" rx="8"/>
+    <rect x="351" y="37" width="258" height="82" rx="8"/>
+    <rect x="667" y="37" width="258" height="82" rx="8"/>
+  </g>
+  <path d="M293 78h48m-11-10 11 10-11 10M609 78h48m-11-10 11 10-11 10" fill="none" stroke="#ffb46e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="none" stroke="#a7c8a5" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M62 67h12l8 11-8 11H62l-8-11zM82 78h13"/>
+    <path d="m371 72 18-10 18 10v15l-18 10-18-10zm0 0 18 10 18-10m-18 10v15"/>
+    <rect x="687" y="63" width="41" height="28" rx="3"/>
+    <path d="m694 80 7-5 7 5 11-9m-14 20v7m-8 0h16"/>
+  </g>
+  <g font-family="Menlo, Consolas, monospace" fill="#edf1df" font-size="32" font-weight="700">
+    <text x="113" y="89">PLAN</text>
+    <text x="431" y="89">ACT</text>
+    <text x="746" y="89">OBSERVE</text>
+  </g>
+</svg>
