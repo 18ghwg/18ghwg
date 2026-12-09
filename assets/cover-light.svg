@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title">
+  <title id="title">18ghwg — 方块地形与探索路径</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 H 0 V 24" fill="none" stroke="#dcdccf"/>
+    </pattern>
+    <clipPath id="bounds"><rect x="1" y="1" width="958" height="218" rx="15"/></clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="959" height="219" rx="16" fill="#f6f3e8" stroke="#cecdbc"/>
+  <g clip-path="url(#bounds)">
+    <path d="M 438 0 H 960 V 220 H 438 Z" fill="url(#grid)"/>
+    <path d="M 438 0 V 220" stroke="#cecdbc"/>
+
+    <g transform="translate(555 38)">
+      <path d="M-60 137 105 215 354 98 184 21Z" stroke="#cecdbc" fill="none"/>
+      <path d="M-28 122 137 200 M7 106 172 184 M43 89 208 167 M78 72 243 150 M114 55 279 133 M149 38 314 116 M-26 153 218 36 M8 169 252 51 M42 185 286 67 M76 201 320 82" fill="none" stroke="#cecdbc"/>
+      <g stroke="#f6f3e8" stroke-width="1.5" stroke-linejoin="round">
+        <path d="M45 97 87 78 129 97 87 117Z" fill="#cad7b5"/>
+        <path d="M45 97 87 117V144L45 124Z" fill="#adc59a"/>
+        <path d="M87 117 129 97V124L87 144Z" fill="#7aa075"/>
+
+        <path d="M129 97 171 78 213 97 171 117Z" fill="#cad7b5"/>
+        <path d="M129 97 171 117V144L129 124Z" fill="#adc59a"/>
+        <path d="M171 117 213 97V124L171 144Z" fill="#7aa075"/>
+
+        <path d="M171 78 213 59 255 78 213 98Z" fill="#cad7b5"/>
+        <path d="M171 78 213 98V125L171 105Z" fill="#adc59a"/>
+        <path d="M213 98 255 78V105L213 125Z" fill="#7aa075"/>
+
+        <path d="M87 74 129 55 171 74 129 94Z" fill="#8daf7f"/>
+        <path d="M87 74 129 94V124L87 104Z" fill="#5a825b"/>
+        <path d="M129 94 171 74V104L129 124Z" fill="#3a654c"/>
+
+        <path d="M129 31 171 12 213 31 171 51Z" fill="#8daf7f"/>
+        <path d="M129 31 171 51V102L129 82Z" fill="#5a825b"/>
+        <path d="M171 51 213 31V82L171 102Z" fill="#3a654c"/>
+      </g>
+      <path d="M-51 80H15L47 65H75 M228 34H276L301 22H359" fill="none" stroke="#476c50" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 7"/>
+      <circle cx="-51" cy="80" r="4" fill="#8d451e"/>
+      <circle cx="359" cy="22" r="4" fill="#8d451e"/>
+      <path d="M171 -19 183 -5 171 9 159 -5Z" fill="#8d451e" stroke="#f6f3e8" stroke-width="2"/>
+    </g>
+
+    <path d="M 49 59 H 78" fill="none" stroke="#8d451e" stroke-width="4" stroke-linecap="round"/>
+    <text x="46" y="132" fill="#173826" font-family="Menlo, Consolas, monospace" font-size="71" font-weight="700" letter-spacing="-3">18ghwg</text>
+    <text x="50" y="165" fill="#496251" font-family="Menlo, Consolas, monospace" font-size="19" letter-spacing="0.8">Games &amp; developer tools</text>
+  </g>
+</svg>
